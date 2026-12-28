@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 460" fill="#fffaf0" stroke="#191914" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="260" cy="428" rx="178" ry="10" fill="#191914"/>
+<path d="M210 258Q196 345 120 338M272 266Q282 330 340 364M361 175Q436 200 399 277M149 195Q67 226 64 126" stroke-width="27" fill="none"/>
+<g transform="rotate(-8 250 165)">
+<path fill="#ff602c" d="M155 58H319Q335 58 348 70L390 108Q398 116 398 131V250Q398 265 381 271L326 289H148Q123 289 123 265V88Q123 58 155 58Z"/>
+<rect x="118" y="58" width="219" height="231" rx="26" fill="#ff713e"/>
+<rect x="137" y="79" width="180" height="151" rx="28" fill="#191914"/>
+<rect x="145" y="87" width="172" height="143" rx="27"/>
+<g fill="#191914"><ellipse cx="201" cy="142" rx="7" ry="19"/><ellipse cx="255" cy="142" rx="7" ry="19"/></g>
+<path d="M191 177Q225 220 265 177M186 181l10-9M260 172l10 9" fill="none" stroke-width="6"/>
+<path d="M150 259h71M353 190v50m13-45v41m13-36v31" stroke-width="8"/>
+<circle cx="297" cy="259" r="10"/>
+</g>
+<path d="M50 134Q21 124 22 97Q23 86 35 93L20 64Q16 50 29 52L48 76L39 42Q38 28 52 34L67 70L69 43Q75 29 85 43L85 87Q108 65 111 84L89 124L76 135Z"/>
+<path d="M85 87Q64 92 62 111M35 93L46 106" fill="none"/>
+<rect x="43" y="126" width="49" height="17" rx="8" transform="rotate(-10 65 133)"/>
+<g transform="rotate(20 400 283)"><rect x="377" y="263" width="49" height="17" rx="8"/><path d="M381 281Q349 302 367 317L378 312Q379 341 397 331Q412 340 417 324Q442 320 420 281Z"/><path d="M397 331v-15m20 8-3-13"/></g>
+<g id="shoe" transform="rotate(19 109 350)">
+<path fill="#ff602c" d="M84 310H143V383H20Q11 340 78 338Z"/>
+<path d="M19 382Q10 359 44 348Q69 353 67 382ZM18 381H145V395H18Q11 389 18 381ZM80 305H147V319H80Z"/>
+<path d="M68 337l9 12m5-16 9 12"/><circle cx="118" cy="348" r="9"/>
+</g>
+<g transform="rotate(-29 345 363)">
+<path fill="#ff602c" d="M321 328H378V397H247Q243 356 313 354Z"/>
+<path d="M247 397Q245 374 275 365Q301 370 300 397ZM244 395H381V409H244ZM317 320H382V335H317Z"/>
+<path d="M302 352l9 12m6-17 9 12"/><circle cx="351" cy="365" r="9"/>
+</g>
+<path fill="#191914" d="M435 29Q438 69 469 72Q438 77 435 115Q430 77 402 72Q431 67 435 29ZM57 220Q60 244 80 248Q60 251 57 276Q53 251 34 248Q54 244 57 220Z"/>
+<path d="M444 171l26-10m-25 27 41 2m-41 16 28 11M139 25l13 14M173 12l6 18M460 346h30m-50 17h33" fill="none"/>
+</svg>
